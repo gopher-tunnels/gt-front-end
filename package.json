@@ -15,7 +15,7 @@
     "@noble/hashes": "^2.0.1",
     "@react-native-community/netinfo": "^11.4.1",
     "@react-native-masked-view/masked-view": "^0.3.1",
-    "@rnmapbox/maps": "^10.2.6",
+    "@rnmapbox/maps": "^10.3.19",
     "axios": "^1.9.0",
     "base64-arraybuffer": "^1.0.2",
     "dayjs": "^1.11.12",

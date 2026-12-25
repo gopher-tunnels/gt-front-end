@@ -63,7 +63,7 @@ export default {
           ],
         },
       ],
-      ["@rnmapbox/maps", { RNMapboxMapsVersion: "11.15.2" }],
+      ["@rnmapbox/maps", { RNMapboxMapsVersion: "11.33.0" }],
       [
         "expo-location",
         {
