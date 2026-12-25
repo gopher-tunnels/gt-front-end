@@ -5,7 +5,7 @@ export default {
     slug: "GT",
     // newArchEnabled: false,
     platforms: ["ios", "android"],
-    version: "1.0.3",
+    version: "1.0.4",
     orientation: "portrait",
     icon: "./assets/images/icon.png",
     userInterfaceStyle: "automatic",
