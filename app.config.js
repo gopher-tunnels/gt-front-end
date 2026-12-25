@@ -5,7 +5,7 @@ export default {
     slug: "GT",
     // newArchEnabled: false,
     platforms: ["ios", "android"],
-    version: "1.0.3",
+    version: "1.0.4",
     orientation: "portrait",
     icon: "./assets/images/icon.png",
     userInterfaceStyle: "automatic",
@@ -63,7 +63,7 @@ export default {
           ],
         },
       ],
-      ["@rnmapbox/maps", { RNMapboxMapsVersion: "11.15.2" }],
+      ["@rnmapbox/maps", { RNMapboxMapsVersion: "11.33.0" }],
       [
         "expo-location",
         {
